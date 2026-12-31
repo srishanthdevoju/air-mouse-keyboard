@@ -1,0 +1,7 @@
+opencv-python>=4.8
+mediapipe==0.10.35
+pyautogui>=0.9
+numpy>=1.24
+
+# Note: The hand_landmarker.task model file must be present in the project directory.
+# It will be automatically downloaded on first run if missing.
